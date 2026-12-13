@@ -1,0 +1,32 @@
+# Datos personales y financieros: nunca se suben a Git
+datos/
+data/
+*.csv
+*.xls
+*.xlsx
+*.ofx
+*.qif
+*.pdf
+*.sqlite
+*.db
+
+# Claves y configuración privada
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Dependencias y archivos generados
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
